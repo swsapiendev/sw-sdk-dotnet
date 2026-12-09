@@ -2768,6 +2768,9 @@ Este método recibe los siguientes parámetros:
 * XML del comprobante
 
 
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
+
 **Ejemplo de XML**
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -3095,6 +3098,9 @@ Este método recibe los siguientes parámetros:
 * Url Servicios SW
 * Usuario y contraseña ó token
 * XML con datos requeridos para la aceptación/rechazo de la cancelación
+
+> [!IMPORTANT]
+> Dentro del atributo `RfcPacEnviaSolicitud` debe contener el valor `ICA050422AA6` en ambiente productivo, para ambiente de pruebas `SPR190613I52`.
 
 **Ejemplo de XML**
 ```xml
